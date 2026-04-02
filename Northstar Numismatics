@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northstar Numismatics</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #0b132b;
+      color: #fff;
+    }
+    header {
+      background: #1c2541;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    header p {
+      color: #ccc;
+    }
+    nav {
+      background: #3a506b;
+      padding: 0.75rem;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .card {
+      background: #1c2541;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+    .product {
+      background: #3a506b;
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+    }
+    .product img {
+      max-width: 100%;
+      border-radius: 5px;
+    }
+    .price {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+      color: #ffd166;
+    }
+    button {
+      margin-top: 0.5rem;
+      padding: 0.5rem 1rem;
+      border: none;
+      background: #ffd166;
+      color: #000;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #1c2541;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Northstar Numismatics</h1>
+  <p>Premium Coins for Collectors & Investors</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#shop">Shop</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Welcome</h2>
+    <p>Welcome to Northstar Numismatics. We specialize in high-quality collectible coins, bullion, and rare finds. Whether you're a seasoned collector or just getting started, we’ve got something for you.</p>
+  </div>
+
+  <div class="card" id="shop">
+    <h2>Featured Coins</h2>
+    <div class="products">
+
+      <div class="product">
+        <img src="https://via.placeholder.com/250" alt="Coin">
+        <h3>1921 Morgan Silver Dollar</h3>
+        <p class="price">$45 CAD</p>
+        <button>Buy Now</button>
+      </div>
+
+      <div class="product">
+        <img src="https://via.placeholder.com/250" alt="Coin">
+        <h3>Canadian Maple Leaf 1oz Silver</h3>
+        <p class="price">$38 CAD</p>
+        <button>Buy Now</button>
+      </div>
+
+      <div class="product">
+        <img src="https://via.placeholder.com/250" alt="Coin">
+        <h3>Gold Sovereign Coin</h3>
+        <p class="price">$650 CAD</p>
+        <button>Buy Now</button>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="card" id="about">
+    <h2>About Us</h2>
+    <p>Northstar Numismatics is dedicated to providing authentic, high-quality coins. We focus on transparency, fair pricing, and helping collectors build meaningful collections.</p>
+  </div>
+
+  <div class="card" id="contact">
+    <h2>Contact</h2>
+    <p>Email: sales@northstarnumismatics.com</p>
+    <p>Location: Canada</p>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Northstar Numismatics</p>
+</footer>
+
+</body>
+</html>
